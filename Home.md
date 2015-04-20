@@ -7,6 +7,7 @@ Welcome to the HyperChat wiki!
  - Defining fields using JSON
  - Themes
  - Defining themes using JSON
+
 ## Developers
  - Contributing to HyperChat
  - Defining fields using Java
